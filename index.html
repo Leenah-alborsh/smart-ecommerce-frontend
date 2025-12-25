@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smartify - Your Smart Store</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!--  CSS files -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/recommended.css" />
+    <link rel="stylesheet" href="css/offers.css" />
+    <link rel="stylesheet" href="css/best-sellers.css" />
+    <link rel="stylesheet" href="css/testimonials.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+
+  <body>
+    <!--Header-->
+    <header class="header">
+      <div class="logo">
+        <i class="fa-solid fa-bolt"></i>
+        <span>Smartify</span>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#recommended">Recommended</a>
+        <a href="#best-sellers">Best Sellers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#deals">Deals</a>
+      </nav>
+
+      <div class="actions">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search products..." />
+        </div>
+
+        <!-- MENU BUTTON -->
+        <button class="icon-btn menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- SEARCH BUTTON -->
+        <button class="icon-btn search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <!-- FAVORITES BUTTON -->
+        <button class="icon-btn fav-btn">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <!-- CART BUTTON -->
+        <button class="icon-btn cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= MOBILE MENU ================= -->
+    <div class="mobile-menu">
+      <button class="close-menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <nav class="mobile-nav">
+        <a href="#home">Home</a>
+        <a href="#recommended">Recommended</a>
+        <a href="#best-sellers">Best Sellers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#deals">Deals</a>
+      </nav>
+    </div>
+
+    <!-- ================= SEARCH OVERLAY ================= -->
+    <div class="search-overlay">
+      <button class="close-search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="search-overlay-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search products..." />
+      </div>
+    </div>
+
+    <!--Hero-->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>
+          Smart Devices<br />
+          For a <span>Smarter Life</span>
+        </h1>
+        <p>Experience cutting-edge devices for modern living</p>
+
+        <div class="hero-buttons">
+          <button class="btn primary">Shop Now</button>
+          <button class="btn secondary">Browse Products</button>
+        </div>
+
+        <!-- INFO CARDS -->
+        <div class="hero-cards">
+          <div class="hero-card pink">
+            <h4>Top Offer</h4>
+            <span>Save 30%</span>
+          </div>
+          <div class="hero-card purple">
+            <h4>New Arrivals</h4>
+            <span>Latest Devices</span>
+          </div>
+          <div class="hero-card blue">
+            <h4>Customer Favorites</h4>
+            <span>★★★★★</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="assets/images/3efedc0d-90c2-40d0-aed9-fddb73858358.png"
+          class="hero-img active"
+          alt="Phone"
+        />
+        <img
+          src="assets/images/device_set_1_no_bg.png"
+          class="hero-img"
+          alt="Phone"
+        />
+        <img
+          src="assets/images/device_set_3_no_bg.png"
+          class="hero-img"
+          alt="Phone"
+        />
+      </div>
+    </section>
+
+    <!-- Recommended -->
+    <section class="recommended" id="recommended">
+      <!-- Background Shapes -->
+      <div class="bg-shapes">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+      </div>
+      <button class="scroll-btn left">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <button class="scroll-btn right">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <div class="content">
+        <div class="section-header">
+          <h2>Recommended For You</h2>
+          <p>Handpicked tech products based on your interests</p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <div class="product-card show">
+            <span class="badge new">New</span>
+
+            <div class="product-image">
+              <img
+                src="assets/images/iphone_white_no_bg.png"
+                alt="Nova X Smartphone"
+              />
+              <button class="fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <h4>Nova X Smartphone</h4>
+
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span>(124)</span>
+            </div>
+
+            <span class="price">$999</span>
+
+            <button class="add-cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card show">
+            <span class="badge best">Best Seller</span>
+
+            <div class="product-image">
+              <img
+                src="assets/images/macbook_no_bg.png"
+                alt="Techva Pro Laptop"
+              />
+              <button class="fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <h4>Techva Pro Laptop</h4>
+
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span>(89)</span>
+            </div>
+
+            <span class="price">$1499</span>
+
+            <button class="add-cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card show">
+            <span class="badge sale">-20%</span>
+
+            <div class="product-image">
+              <img
+                src="assets/images/device_set_2_no_bg.png"
+                alt="Pulse Wireless Headphones"
+              />
+              <button class="fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <h4>Pulse Wireless Headphones</h4>
+
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span>(52)</span>
+            </div>
+
+            <span class="price">$249</span>
+
+            <button class="add-cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card show">
+            <div class="product-image">
+              <img
+                src="assets/images/device_set_3_no_bg.png"
+                alt="Techva Pad Air"
+              />
+              <button class="fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <h4>Techva Pad Air</h4>
+
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span>(77)</span>
+            </div>
+
+            <span class="price">$799</span>
+
+            <button class="add-cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offers -->
+    <section class="offers" id="deals">
+      <div class="offers-wrapper">
+        <div class="offers-layout">
+          <!-- BACKGROUND SHAPES -->
+          <div class="bg-shapes">
+            <span class="shape blue-shape"></span>
+          </div>
+
+          <!-- LEFT SIDE -->
+          <div class="offers-left">
+            <!-- TEXT -->
+            <div class="offer-main">
+              <span class="offer-badge"
+                ><i class="fa-solid fa-bolt"></i> Limited Offer</span
+              >
+              <h2>Exclusive Summer Sale</h2>
+              <p>
+                Save up to <strong>40%</strong> on selected tech devices.
+                Limited-time deals you don’t want to miss.
+              </p>
+
+              <div class="offer-countdown">
+                Ends in <span id="offer-timer">02:14:35</span>
+              </div>
+            </div>
+
+            <!-- PRODUCTS -->
+            <div class="offer-products">
+              <!-- Card -->
+              <div class="offer-card">
+                <span class="card-badge discount">-40%</span>
+
+                <button class="fav">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <img
+                  src="assets/images/iphone_white_no_bg.png"
+                  alt="Nova X Smartphone"
+                />
+
+                <h4>Nova X Smartphone</h4>
+
+                <div class="rating">★★★★☆ <span>(4.5)</span></div>
+
+                <div class="price">
+                  <span class="old-price">$999</span>
+                  <span class="new-price">$699</span>
+                </div>
+
+                <div class="card-actions">
+                  <button class="btn small primary">Buy Now</button>
+                  <button class="btn small ghost">View</button>
+                </div>
+              </div>
+
+              <div class="offer-card highlight">
+                <span class="card-badge bestseller">Best Seller</span>
+
+                <button class="fav">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <img
+                  src="assets/images/macbook_no_bg.png"
+                  alt="Techva Pro Laptop"
+                />
+
+                <h4>Techva Pro Laptop</h4>
+
+                <div class="rating">★★★★★ <span>(5.0)</span></div>
+
+                <div class="price">
+                  <span class="old-price">$1499</span>
+                  <span class="new-price">$1099</span>
+                </div>
+
+                <div class="card-actions">
+                  <button class="btn small primary">Buy Now</button>
+                  <button class="btn small ghost">View</button>
+                </div>
+              </div>
+
+              <!-- Card -->
+              <div class="offer-card">
+                <span class="card-badge limited">⏳ Ends Today</span>
+
+                <button class="fav">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <img
+                  src="assets/images/device_set_2_no_bg.png"
+                  alt="Pulse Headphones"
+                />
+
+                <h4>Pulse Headphones</h4>
+
+                <div class="rating">★★★★☆ <span>(4.2)</span></div>
+
+                <div class="price">
+                  <span class="old-price">$249</span>
+                  <span class="new-price">$179</span>
+                </div>
+
+                <div class="card-actions">
+                  <button class="btn small primary">Buy Now</button>
+                  <button class="btn small ghost">View</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="offer-cta">
+              <button class="btn primary">Shop All Deals</button>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE -->
+          <div class="offers-right">
+            <div class="sale-box">
+              <div class="sale-track" id="track">
+                <div class="sale-line fill">SALE</div>
+                <div class="sale-line outline">SALE</div>
+                <div class="sale-line fill">SALE</div>
+                <div class="sale-line outline">SALE</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Best Sellers-->
+    <section class="best-sellers" id="best-sellers">
+      <!--shapes-->
+      <div class="bg-shapes">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+      </div>
+
+      <div class="best-header">
+        <h2>Best Sellers</h2>
+        <a href="#" class="view-all"
+          >View All <i class="fa-solid fa-arrow-right"></i
+        ></a>
+      </div>
+
+      <button class="scroll-btn left">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <button class="scroll-btn right">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <div class="best-grid">
+        <!-- Card 1 -->
+        <div class="best-card">
+          <button class="fav"><i class="fa-regular fa-heart"></i></button>
+          <span class="badge sale">-40%</span>
+
+          <img
+            src="assets/images/iphone_white_no_bg.png"
+            alt="Samsung Galaxy S22"
+          />
+
+          <h4>Samsung Galaxy S22</h4>
+          <p class="spec">Ultra 256 GB</p>
+
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <span>(124)</span>
+          </div>
+
+          <div class="price">
+            <span class="old">$2,100.00</span>
+            $1,780.00
+          </div>
+
+          <button class="add-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="best-card">
+          <button class="fav"><i class="fa-regular fa-heart"></i></button>
+          <span class="badge limited">
+            <i class="fa-solid fa-bolt"></i> Limited
+          </span>
+
+          <img src="assets/images/device_set_2_no_bg.png" alt="Laptop" />
+
+          <h4>Techva Pro Laptop</h4>
+          <p class="spec">16GB RAM • 1TB SSD</p>
+
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span>(89)</span>
+          </div>
+
+          <div class="price">$1,499.00</div>
+
+          <button class="add-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="best-card">
+          <button class="fav"><i class="fa-regular fa-heart"></i></button>
+          <span class="badge hot"> <i class="fa-solid fa-fire"></i> Hot </span>
+
+          <img src="assets/images/device_set_3_no_bg.png" alt="Headphones" />
+
+          <h4>Pulse Wireless Headphones</h4>
+          <p class="spec">Noise Cancelling</p>
+
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <span>(62)</span>
+          </div>
+
+          <div class="price">$249.00</div>
+
+          <button class="add-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="best-card">
+          <button class="fav"><i class="fa-regular fa-heart"></i></button>
+          <span class="badge new"> <i class="fa-solid fa-tag"></i> New </span>
+
+          <img src="assets/images/device_set_4_no_bg.png" alt="Tablet" />
+
+          <h4>Techva Pad Air</h4>
+          <p class="spec">128 GB • Wi-Fi</p>
+
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <span>(77)</span>
+          </div>
+
+          <div class="price">$799.00</div>
+
+          <button class="add-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="best-card">
+          <button class="fav"><i class="fa-regular fa-heart"></i></button>
+          <span class="badge sale">-20%</span>
+
+          <img src="assets/images/macbook_no_bg.png" alt="Smart Watch" />
+
+          <h4>Nova Smart Watch</h4>
+          <p class="spec">Series 8</p>
+
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <span>(41)</span>
+          </div>
+
+          <div class="price">
+            <span class="old">$299.00</span>
+            $239.00
+          </div>
+
+          <button class="add-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="best-card">
+          <button class="fav"><i class="fa-regular fa-heart"></i></button>
+
+          <img src="assets/images/iphone_set_3_no_bg.png" alt="Camera" />
+
+          <h4>Vision Pro Camera</h4>
+          <p class="spec">4K Ultra HD</p>
+
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span>(58)</span>
+          </div>
+
+          <div class="price">$1,099.00</div>
+
+          <button class="add-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="reviews">
+      <!-- background shapes -->
+      <div class="bg-shapes">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+      </div>
+
+      <div class="testimonials-header">
+        <h2>What Our Customers Say</h2>
+        <i class="fa-solid fa-heart"></i>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Card 1 -->
+        <div class="testimonial-card">
+          <img
+            src="assets/images/iphone_white_no_bg.png"
+            alt="Samsung Galaxy S22"
+          />
+
+          <div class="testimonial-content">
+            <div class="user">
+              <span class="avatar">L</span>
+              <div>
+                <h4>Leenah</h4>
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+
+            <p class="comment">Absolutely amazing product.</p>
+
+            <div class="date">
+              <i class="fa-regular fa-calendar"></i>
+              Feb 2025
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card">
+          <img
+            src="assets/images/device_set_3_no_bg.png"
+            alt="Wireless Headphones"
+          />
+
+          <div class="testimonial-content">
+            <div class="user">
+              <span class="avatar">D</span>
+              <div>
+                <h4>Dina</h4>
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+
+            <p class="comment">Outstanding quality and performance.</p>
+
+            <div class="date">
+              <i class="fa-regular fa-calendar"></i>
+              Feb 2025
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card">
+          <img src="assets/images/macbook_no_bg.png" alt="Techva Laptop" />
+
+          <div class="testimonial-content">
+            <div class="user">
+              <span class="avatar">W</span>
+              <div>
+                <h4>Wafaa</h4>
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </div>
+              </div>
+            </div>
+
+            <p class="comment">A reliable brand I truly trust.</p>
+
+            <div class="date">
+              <i class="fa-regular fa-calendar"></i>
+              Feb 2025
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="testimonial-card">
+          <img src="assets/images/iphone_set_3_no_bg.png" alt="Smartphone" />
+
+          <div class="testimonial-content">
+            <div class="user">
+              <span class="avatar">L</span>
+              <div>
+                <h4>Layal</h4>
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+
+            <p class="comment">Excellent device experience from day one.</p>
+
+            <div class="date">
+              <i class="fa-regular fa-calendar"></i>
+              Feb 2025
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Column 1 -->
+        <div class="footer-col">
+          <h4>About Techva</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Return & Refund Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col newsletter">
+          <h4>Stay Up to Date</h4>
+          <p>Subscribe to our newsletter for exclusive offers.</p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" />
+            <button type="submit">Subscribe Now</button>
+          </form>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col support">
+          <div class="support-box">
+            <i class="fa-regular fa-envelope"></i>
+            <h5>Need Help?</h5>
+            <p>Get in touch with us anytime</p>
+            <a href="#">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        <p>© 2025 Techva. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

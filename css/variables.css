@@ -1,0 +1,16 @@
+:root {
+  --bg-main: #0b0820;
+  --bg-gradient: radial-gradient(circle at top right, #1b0f4d, #0b0820 70%);
+
+  --purple: #6c4cff;
+  --blue: #2f6bff;
+
+  --card-bg: #14103a;
+
+  --text-main: #ffffff;
+  --text-muted: #b7b7d6;
+
+  --radius: 16px;
+  --transition: 0.35s ease;
+}
+

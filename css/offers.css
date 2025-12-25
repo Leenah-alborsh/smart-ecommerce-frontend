@@ -1,0 +1,356 @@
+/* =========================
+   OFFERS SECTION
+========================= */
+.offers {
+  padding: 70px 60px;
+  overflow: hidden;
+}
+
+.offers-wrapper {
+  position: relative;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06));
+  backdrop-filter: blur(30px);
+  border-radius: 28px;
+  padding: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.offers-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr; /* كاردز أصغر + SALE أكبر */
+  gap: 36px;
+  align-items: center;
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+.offers-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+
+  z-index: 2;
+}
+.blue-shape {
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, #7a5cff, #4d7cff);
+  top: -140px;
+  left: -140px;
+}
+
+/* =========================
+   TEXT
+========================= */
+.offer-badge {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffb3ec;
+  margin-bottom: 6px;
+}
+
+.offer-main h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.offer-main p {
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+.offer-countdown {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #ffd6f3;
+}
+
+/* =========================
+   PRODUCTS GRID
+========================= */
+.offer-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 820px; /* شدّ الكاردز ناحية الشمال */
+}
+
+/* =========================
+   CARD
+========================= */
+.offer-card {
+  position: relative;
+
+  background: linear-gradient(
+    135deg,
+    rgba(122, 92, 255, 0.18),
+    rgba(30, 30, 60, 0.55)
+  );
+
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(122, 92, 255, 0.25);
+
+  border-radius: 18px;
+  padding: 16px 12px;
+  text-align: center;
+
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 60px rgba(122, 92, 255, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* =========================
+   CARD BADGES
+========================= */
+.card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.card-badge.discount {
+  background: #ff5adf;
+  color: #fff;
+  border: 1px solid #ff5adf;
+}
+
+.card-badge.bestseller {
+  background: rgba(255, 214, 243, 0.25);
+  color: #ffd6f3;
+}
+
+.card-badge.limited {
+  background: rgba(255, 186, 120, 0.25);
+  color: #ffba78;
+}
+.offer-badge {
+  color: #8aa2ff;
+  filter: drop-shadow(0 0 6px rgba(138, 162, 255, 0.65));
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.offer-badge i {
+  color: #8aa2ff;
+  filter: drop-shadow(0 0 6px rgba(138, 162, 255, 0.65));
+  animation: boltPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes boltPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 6px rgba(255, 90, 223, 0.45));
+  }
+  50% {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 10px rgba(255, 90, 223, 0.8));
+  }
+}
+
+/* =========================
+   WISHLIST
+========================= */
+.fav {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.offer-card:hover .fav {
+  background: linear-gradient(135deg, #ff5adf, #7a5cff);
+}
+
+.fav:hover {
+  transform: scale(1.1);
+}
+
+/* =========================
+   IMAGE
+========================= */
+.offer-card img {
+  height: 68px; /* أصغر */
+  object-fit: contain;
+  margin: 14px 0 10px;
+}
+
+/* =========================
+   TITLE
+========================= */
+.offer-card h4 {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #ffffff;
+}
+
+/* =========================
+   RATING
+========================= */
+.offer-products .rating {
+  font-size: 12px;
+  color: #ffd6f3;
+  margin-bottom: 6px;
+  color: #ffcc70;
+  display: flex;
+  justify-content: center;
+}
+
+.rating span {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* =========================
+   PRICE
+========================= */
+.price {
+  margin-bottom: 10px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-right: 6px;
+}
+
+.new-price {
+  color: #ff5adf;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+.card-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn.small {
+  padding: 7px 14px;
+  font-size: 12px;
+  border-radius: 12px;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #ff5adf, #a875ff);
+  color: #fff;
+  border: none;
+}
+
+.btn.ghost {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+/* =========================
+   CTA
+========================= */
+.offer-cta {
+  margin-top: 18px;
+}
+
+/* =========================
+   RIGHT SIDE - SALE
+========================= */
+.offers-right {
+  display: flex;
+  justify-content: flex-start; /* أقرب للنص */
+  align-items: center;
+  padding-left: 24px;
+  z-index: 2;
+}
+
+.sale-box {
+  height: 180px; /* أكبر */
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.sale-track {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: saleMove 3.2s linear infinite; /* أهدى */
+}
+
+@keyframes saleMove {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+.sale-line {
+  font-size: 72px; /* أكبر */
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.sale-line.outline {
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(122, 92, 255, 0.4);
+}
+
+.sale-line.fill {
+  color: #ff5adf;
+  opacity: 0.7;
+  text-shadow: 0 8px 26px rgba(255, 90, 223, 0.35);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+  .offers-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-right {
+    display: none;
+  }
+
+  .offer-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
