@@ -342,15 +342,102 @@
    RESPONSIVE
 ========================= */
 @media (max-width: 992px) {
+  .offers {
+    padding: 50px 24px;
+  }
+
+  .offers-wrapper {
+    padding: 32px;
+  }
+
   .offers-layout {
     grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .offer-products {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 100%;
   }
 
   .offers-right {
     display: none;
   }
 
+  .offer-main h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .offers {
+    padding: 40px 18px;
+  }
+
+  .offers-wrapper {
+    padding: 26px 20px;
+    border-radius: 22px;
+  }
+
+  .offers-left {
+    gap: 20px;
+  }
+
+  .offer-main h2 {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .offer-main p {
+    font-size: 14px;
+  }
+
   .offer-products {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .offer-card {
+    padding: 18px 16px;
+  }
+
+  .offer-card img {
+    height: 80px;
+  }
+
+  .card-actions {
+    gap: 10px;
+  }
+
+  .btn.small {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .offer-badge {
+    font-size: 12px;
+  }
+
+  .offer-countdown {
+    font-size: 13px;
+  }
+
+  .offer-card h4 {
+    font-size: 14px;
+  }
+
+  .rating {
+    font-size: 13px;
+  }
+
+  .new-price {
+    font-size: 14px;
+  }
+
+  .fav {
+    width: 30px;
+    height: 30px;
   }
 }
